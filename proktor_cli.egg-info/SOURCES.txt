@@ -1,0 +1,9 @@
+setup.py
+proktor/__init__.py
+proktor/main.py
+proktor_cli.egg-info/PKG-INFO
+proktor_cli.egg-info/SOURCES.txt
+proktor_cli.egg-info/dependency_links.txt
+proktor_cli.egg-info/entry_points.txt
+proktor_cli.egg-info/requires.txt
+proktor_cli.egg-info/top_level.txt
